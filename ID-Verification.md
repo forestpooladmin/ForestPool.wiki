@@ -2,7 +2,7 @@ ID verification is responsible for verifying user identity.
 
 ## Why:
 
-Simply protect everyone.
+Simply to protect everyone.
 
 Though this platform is targeting local commuter, but still you might not feeling comfortable share ride with other people you might not know before. With ID verification, we will have his profile and maybe run a background check to ensure safety (like `Uber` will do background check on their driver).
 
