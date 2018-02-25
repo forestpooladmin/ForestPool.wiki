@@ -9,13 +9,14 @@ ForestPool is a **regional** car pool platform. It is free to use for both passe
 As for current design, the system will developed using microservices architecture.
 
 Service components includes:
-1. Registration and Authentication: User registration and  authentication.
+1. [Registration and Authentication](https://github.com/forestpooladmin/ForestPool/wiki/Registration-and-Authentication): User registration and  authentication.
 2. [ID Verification](https://github.com/forestpooladmin/ForestPool/wiki/ID-Verification): Verify user ID to protect each other.
 3. Matching system: Core system. Responsible for matching passengers and drivers. Planned 2 types of matching, [User Matching mode](https://github.com/forestpooladmin/ForestPool/wiki/User-Matching-Mode) and [System Matching mode](https://github.com/forestpooladmin/ForestPool/wiki/System-Matching-Mode).
 4. Rating system: Rating can be given by system and other persons.
 5. Group Chatting system: Temporary group chat.
 6. Gifting system: Handling payments and gifts.
 7. Notification system: send reminder via SMS or email.
+8. API Gateway: Client (mobile apps) will not talk to each services directly, but via API Gateway. API Gateway will verify the authentication token and distribute to other services via gRPC.
 
 ## How It Works:
 
